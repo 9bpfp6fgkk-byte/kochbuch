@@ -1,0 +1,3 @@
+Kochbuch: Offline-App. Alles liegt im Zweig gh-pages und wird von dort als Webseite veröffentlicht.
+Bei jeder Änderung die Versionsnummer in sw.js erhöhen, sonst zeigen iPad und iPhone die alte Version.
+Rezepte und Fotos liegen nur auf dem Gerät (IndexedDB "kochbuch").
